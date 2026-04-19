@@ -6,6 +6,10 @@ Multi-agent coordination via MCP between Claude desktop and Claude Code using fi
 
 Built because clipboard copy-paste between two Claude instances loses observability and breaks when either side wants structured state. This project makes that handoff auditable, real-time, and reversible — without touching anything upstream of the two official clients.
 
+## Status: Personal Project
+
+This is a personal development tool built for my own workflow. It's published as portfolio material and for anyone who finds it useful. **Use at your own risk** — the MIT license covers the legal version, but plainly: I make no guarantees about fitness, security, or ongoing maintenance. Run it on your own machine, review the code yourself before trusting it, and don't deploy it anywhere it wasn't designed for.
+
 ## The Problem
 
 If you use both Claude desktop and Claude Code in the same workflow, sharing context between them is manual. You read from one, select, copy, paste into the other. That works, but:
