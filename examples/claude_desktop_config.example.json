@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "claude-sync": {
+      "command": "node",
+      "args": ["<ABSOLUTE_PATH_TO_YOUR_CLONE>/claude-sync-mcp.mjs"]
+    }
+  }
+}

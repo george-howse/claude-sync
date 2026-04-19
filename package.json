@@ -1,0 +1,31 @@
+{
+  "name": "claude-sync",
+  "version": "2.0.0",
+  "description": "Multi-agent coordination bridge between Claude desktop and Claude Code via file-backed state and real-time browser observability.",
+  "main": "sync-server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node sync-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.0"
+  },
+  "license": "MIT",
+  "author": "George Howse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/george-howse/claude-sync"
+  },
+  "keywords": [
+    "claude",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent",
+    "anthropic",
+    "observability"
+  ]
+}

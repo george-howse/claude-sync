@@ -1,0 +1,22 @@
+node_modules/
+.env
+*.log
+
+# Runtime state and archive — per-user, not repo content
+messages.json
+archive/
+.claude-sync/
+
+# Memory / behavior-coaching files — not publishing any
+memory/
+SOUL.md
+CLAUDE.md
+*.memory.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
